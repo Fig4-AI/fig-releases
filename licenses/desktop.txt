@@ -1,6 +1,6 @@
-Open-source software in the Fig desktop app, version 0.1.36.
+Open-source software in the Fig desktop app, version 0.1.39.
 
-Written on 2026-12-02, after that version was published, from its own build records: the 
+Written when that version was published, from its own build records: the 
 crates its lock file resolves for macOS, Windows and Linux, the npm packages 
 in its interface bundle, the Go modules linked into its helper program, the 
 licence files kept beside its fonts, the copyright files of the Ubuntu 
@@ -53765,7 +53765,7 @@ License: Expat
  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
-======== libnghttp2-14 1.43.0-1ubuntu0.4
+======== libnghttp2-14 1.43.0-1ubuntu0.5
 
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: nghttp2
@@ -63461,7 +63461,7 @@ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-======== libsqlite3-0 3.37.2-2ubuntu0.8
+======== libsqlite3-0 3.37.2-2ubuntu0.10
 
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: sqlite3
@@ -63515,7 +63515,7 @@ License: public-domain
  contributors.
 
 
-======== libssl3 3.0.2-0ubuntu1.30
+======== libssl3 3.0.2-0ubuntu1.31
 
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: OpenSSL
@@ -64616,7 +64616,7 @@ License: BSD-3-Clause
  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
-======== libtiff5 4.3.0-6ubuntu0.14
+======== libtiff5 4.3.0-6ubuntu0.15
 
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: LibTIFF
@@ -64800,7 +64800,7 @@ License: LGPL-2+
  Public License can be found in `/usr/share/common-licenses/LGPL-2'.
 
 
-======== libudev1 249.11-0ubuntu3.22
+======== libudev1 249.11-0ubuntu3.23
 
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: systemd

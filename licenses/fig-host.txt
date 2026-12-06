@@ -1,6 +1,6 @@
-Open-source software in fig-host, version 0.1.36.
+Open-source software in fig-host, version 0.1.39.
 
-Written on 2026-12-02, after that version was published, from its own build records: the Go 
+Written when that version was published, from its own build records: the Go 
 modules linked into it.
 
 

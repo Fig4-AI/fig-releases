@@ -1,6 +1,6 @@
-Open-source software in the Fig core, version 0.1.36.
+Open-source software in the Fig core, version 0.1.39.
 
-Written on 2026-12-02, after that version was published, from the core image itself and its 
+Written when that version was published, from the core image itself and its 
 build records: the Go modules linked into Fig's own program, the copyright 
 file each Debian package in the image carries, the notices the image carries 
 for its other parts, and a list kept by hand of the programs no build records.

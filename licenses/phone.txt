@@ -1,6 +1,6 @@
-Open-source software in the Fig phone app, version 0.1.36.
+Open-source software in the Fig phone app, version 0.1.39.
 
-Written on 2026-12-02, after that version was published, from its own build records: the 
+Written when that version was published, from its own build records: the 
 crates its lock file resolves for iPhone and Android, the npm packages in its 
 interface bundle, the Go modules linked into it, the libraries Gradle put 
 into the Android app with the licence each publisher's record names, and a 
@@ -6742,9 +6742,6 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ################ Android libraries, each with the licence its publisher names for it
-
-These are the libraries of a build made on 2026-12-01 from Fig's source as it
-stood shortly after version 0.1.36. That version's own list was not kept.
 
 
 androidx.activity:activity 1.10.1
